@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Overall page styling */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #de789d;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* Main About section container */
+        .about-section {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 45px;
+            background-color: #ffe3ee;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+
+            /* Align image and content horizontally */
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* Profile image styling */
+        .profile-image {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 16px;
+            flex-shrink: 0;
+        }
+
+        /* Content area */
+        .about-content {
+            flex: 1;
+        }
+
+        /* Small section label */
+        .subtitle {
+            color: #c42786;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        /* Name heading */
+        .about-content h1 {
+            font-size: 36px;
+            color: #000000;
+            font-family: "EB Garamond", serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+            margin-bottom: 15px;
+        }
+
+        /* Bio paragraph */
+        .bio {
+            font-size: 16px;
+            color: #505050;
+            margin-bottom: 25px;
+        }
+
+        /* Skills container */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* Individual skill badges */
+        .skill-tag {
+            background-color: #f5d5e7;
+            color: #000000;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Responsive design for tablets and mobile */
+        @media (max-width: 700px) {
+            .about-section {
+                /* Stack image and content vertically */
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 20px;
+                gap: 25px;
+            }
+
+            .profile-image {
+                width: 200px;
+                height: 200px;
+            }
+
+            .about-content h1 {
+                font-size: 29px;
+            }
+
+            /* Center skill badges on mobile */
+            .skills {
+                justify-content: center;
+            }
+        }
+
+        /* Smaller mobile screens */
+        @media (max-width: 400px) {
+            body {
+                padding: 15px;
+            }
+
+            .about-section {
+                margin: 20px auto;
+            }
+
+            .profile-image {
+                width: 170px;
+                height: 170px;
+            }
+
+            .about-content h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="about-section">
+
+        <!-- Profile photo -->
+        <img
+            src="https://images.pexels.com/photos/12912281/pexels-photo-12912281.png"
+            alt="Lorem ipsum profile placeholder"
+            class="profile-image"
+        >
+
+        <!-- About Me content -->
+        <div class="about-content">
+
+            <p class="subtitle">About Me</p>
+
+            <h1>Amanda Gonzalez</h1>
+
+            <p class="bio">
+                Hello! My name is Amanda Gonzalez. I love pink bows, the vampire diaries tv show, and makeup.
+            </p>
+
+            <!-- Skills badges -->
+            <div class="skills">
+                <span class="skill-tag">Makeup</span>
+                <span class="skill-tag">Decorating</span>
+                <span class="skill-tag">Photography</span>
+                <span class="skill-tag">Cleaning</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

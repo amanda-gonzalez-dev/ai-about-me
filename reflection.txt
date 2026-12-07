@@ -1,0 +1,17 @@
+I used the AI tool ChatGPT.
+
+Initial prompt
+"Create an 'About Me' section for a portfolio website using HTML and CSS only (no JavaScript). It should include:
+- A profile photo on the left (use a placeholder image for now)
+- My name as a heading
+- A short bio paragraph
+- A list of 4 skills displayed as tags/badges
+- Use "lorem ipsum" instead of my information and I can enter that in later.
+
+Make it responsive - should stack vertically on mobile. Use a modern, clean design with a light color scheme. Add comments explaining the CSS."
+
+I used one prompt.
+
+I added a profile picture, and changed colors and font. 
+
+AI code taught me that it can help make development faster, and can help me learn more when styling with CSS or coding with HTML.
